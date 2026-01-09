@@ -40,7 +40,7 @@ COPY ./tailwind.application.config.js ./tailwind.application.config.js
 COPY ./app/javascript ./app/javascript
 COPY ./app/views ./app/views
 
-RUN echo "gem 'shakapacker'" > Gemfile && ./bin/shakapacker
+RUN echo "gem 'shakapacker'" > Gemfile && chmod +x ./bin/shakapacker && ./bin/shakapacker
 
 FROM ruby:3.4.2-alpine AS app
 
